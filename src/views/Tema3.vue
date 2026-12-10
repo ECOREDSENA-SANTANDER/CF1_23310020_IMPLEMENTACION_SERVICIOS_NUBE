@@ -26,7 +26,7 @@
 
     p Asimismo, la escalabilidad y el rendimiento imponen la necesidad de configurar reglas automáticas de autoescalamiento (#[em auto - scaling]) frente a picos de tráfico. Si el análisis de necesidades determina que una aplicación comercial experimentará fluctuaciones masivas de usuarios, la implementación inicial debe contemplar umbrales (por ejemplo, si el uso de la CPU supera el 75 % durante cinco minutos, se debe crear automáticamente una nueva máquina virtual). De este modo, la tecnología se convierte en un habilitador del negocio, alineando las decisiones de configuración en la nube con las metas estratégicas y los factores de cambio comercial previamente abordados.
     
-    p.mb-4 Explore la siguiente infografía para identificar qué hace un sistema, cómo debe comportarse y cómo la nube facilita el cumplimiento de estos requisitos: 
+    p.mb-4 La siguiente tabla presenta las diferencias entre los requerimientos funcionales y no funcionales de un sistema, mediante ejemplos que permiten comprender qué funciones debe realizar, qué condiciones de calidad debe cumplir y cómo los servicios en la nube contribuyen a satisfacer estos requerimientos. 
 
     .mb-0(data-aos='fade-down')
       .titulo-sexto.color-acento-contenido.mb-3
